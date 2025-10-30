@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfoilo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .img-top {
+            width: 23px;
+            position: relative;
+            top: -32px;
+            left: -9px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Fairy's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="contact.html">Contact me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="first">
+            <div class="leftSec">
+                Hi, My name is <span class="purple">Faryal Fatima</span>
+                <div>
+                    and I am a passionate
+                </div>
+                <span id="element"></span>
+
+                <div class="button">
+                    <button class="btn">Download Resume</button>
+                    <button class="btn">Vist GitHub</button>
+                </div>
+                <!-- <div>Web Developer</div> -->
+
+            </div>
+            <div id="services" class="rightSec">
+                <img src="Images/img 1.avif" alt="not loading">
+            </div>
+        </section>
+        <section class="second">
+            <hr>
+            <span class="text-gray">What I have done so far </span>
+            <h1>Work Experience</h1>
+            <div class="box">
+                <div class="vertical">
+                    <img class="img-top" src="Images/html.png" alt="not load">
+                    <div class="vertical-title">
+                        HTML Developer (2018-2020)
+                    </div>
+                    <div class="vertical-desc">
+                        I am a skilled HTML Developer with expertise in creating clean, responsive, and well-structured
+                        web pages. I focus on semantic coding, cross-browser compatibility, and delivering efficient
+                        front-end solutions that align with modern web development standards.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="img-top" src="Images/node.jpeg" alt="not load">
+                    <div class="vertical-title">
+                        Node.JS Developer (2020-2021)
+                    </div>
+                    <div class="vertical-desc">
+                        I am a proficient Node.js Developer with experience in building scalable, high-performance
+                        server-side applications. I specialize in developing RESTful APIs, managing backend logic, and
+                        ensuring efficient data handling for seamless integration with front-end systems.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="img-top" src="Images/js.png" alt="not load">
+                    <div class="vertical-title">
+                        JS Developer (2021-2022)
+                    </div>
+                    <div class="vertical-desc">
+                        I am a skilled JavaScript Developer with a strong grasp of dynamic web functionality and
+                        interactive UI development. I focus on writing clean, efficient code and creating responsive,
+                        user-centric applications that enhance the overall web experience.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="img-top" src="Images/c++.jpeg" alt="not load">
+                    <div class="vertical-title">
+                        C++ Developer (2022-2023)
+                    </div>
+                    <div class="vertical-desc">
+                        I am a competent C++ Developer with expertise in object-oriented programming and efficient
+                        algorithm design. I specialize in developing high-performance applications, and solving complex
+                        computational problems with precision.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="img-top" src="Images/python.jpeg" alt="not load">
+                    <div class="vertical-title">
+                        Python Developer (2023-2025)
+                    </div>
+                    <div class="vertical-desc">
+                        I am a proficient Python Developer with experience in building robust, scalable applications. I
+                        specialize in automation, data processing, and backend development, using clean and efficient
+                        code to solve complex problems and streamline system functionality.
+
+
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-1st">
+                <h3>Fairy's Portfolio Developer</h3>
+            </div>
+            <div class="footer-2nd">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Services</li>
+                    <li>Contact me</li>
+
+                </ul>
+            </div>
+            <div class="footer-3rd">
+                <ul> 
+                    <li>C</li>
+                    <li>C++</li>
+                    <li>HTML</li>                    
+                    <li>CSS</li>
+                     <li>Java</li>
+                </ul>
+            </div>
+            <div class="footer-4th">
+                <ul>
+                    <li>PHP</li>
+                    <li>MySQL</li>
+                    <li>Node.js</li>
+                    <li>Java Script</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-right">
+            copyright&#169 www.fairysportfolio.com | All right reserved
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['WordPress Expert ', 'Web Desiger', '&amp; Web Developer'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+
+</html>
